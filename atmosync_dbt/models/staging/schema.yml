@@ -1,0 +1,28 @@
+
+version: 2
+
+models:
+  - name: stg_container_telemetry
+    description: "Cleaned and structured container telemetry data"
+
+    columns:
+      - name: container_id
+        description: "Unique identifier of the container"
+        data_tests:
+          - not_null
+
+      - name: route_id
+        data_tests:
+          - not_null
+
+      - name: commodity
+        data_tests:
+          - not_null
+
+      - name: internal_temperature_c
+        data_tests:
+          - not_null
+
+      - name: event_ts
+        data_tests:
+          - not_null

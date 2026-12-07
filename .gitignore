@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+.venv_*/
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/superset/
